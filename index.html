@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101014">
+  <title>Buka kalau sayang — buat Mas Ais</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <section class="page page-intro" id="page-one" aria-labelledby="intro-title">
+      <div class="intro-card">
+        <p class="eyebrow"><span class="status-dot"></span> pesan khusus untuk kakak</p>
+        <p class="tiny-label">PERINGATAN KELUARGA</p>
+        <h1 id="intro-title">Jangan di-klik<br>kalau nggak sayang kakak.</h1>
+        <p class="intro-copy">Isinya mungkin bikin terharu dikit. Dikit aja, jangan ge-er.</p>
+        <button class="button button-primary" id="btn-open" type="button">
+          Ya udah, buka aja <span aria-hidden="true">↗</span>
+        </button>
+        <p class="footnote">Kalau nggak dibuka, nanti aku bilang ke Ibu.</p>
+      </div>
+      <span class="orbit orbit-one" aria-hidden="true"></span>
+      <span class="orbit orbit-two" aria-hidden="true"></span>
+    </section>
+
+    <section class="page page-message" id="page-two" aria-labelledby="birthday-title" hidden>
+      <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+      <div class="content-wrap">
+        <p class="eyebrow"><span class="status-dot"></span> pengumuman keluarga</p>
+        <div class="age-tag">LEVEL UP <span aria-hidden="true">↗</span></div>
+        <h1 id="birthday-title">Selamat ulang tahun,<br><span>Mas Ais</span>!</h1>
+        <p class="lead">Selamat ulang tahun, Kak. Semoga hari ini penuh hal baik dan bikin Kakak bahagia.</p>
+
+        <article class="message-card">
+          <section>
+            <p class="section-kicker">01 / hari spesial Kakak</p>
+            <h2>Semoga banyak bahagianya.</h2>
+            <p>Hari ini tentang Kakak—orang yang selalu punya tempat spesial di hidupku. Semoga semua hal baik yang Kakak berikan ke orang-orang, kembali ke Kakak berkali-kali lipat.</p>
+          </section>
+          <div class="rule"></div>
+                    <section>
+            <p class="section-kicker">02 / pesan tulus dari adik</p>
+            <h2>Foto-foto kita.</h2>
+            <div class="photo-gallery" aria-label="Galeri foto bersama Kakak">
+              <img src="foto_10.jpg" alt="Kenangan bersama Kakak" loading="lazy">
+              <img src="foto_9.jpg" alt="Kenangan bersama Kakak" loading="lazy">
+              <img src="foto_11.webp" alt="Kenangan bersama Kakak" loading="lazy">
+              <img src="foto_12.jpg" alt="Kenangan bersama Kakak" loading="lazy">
+              <img src="foto_5.jpg" alt="Kenangan bersama Kakak" loading="lazy">
+              <img src="foto_15.jpg" alt="Kenangan bersama Kakak" loading="lazy">
+              <img src="foto_2.jpg" alt="Kenangan bersama Kakak" loading="lazy">
+              <img src="foto_4.jpg" alt="Kenangan bersama Kakak" loading="lazy">
+              <img src="foto_3.jpg" alt="Kenangan bersama Kakak" loading="lazy">
+            </div>
+          </section>
+          <div class="rule"></div>
+          <section>
+            <p class="section-kicker">03 / doa dari adik</p>
+            <h2>Semoga tahun ini membawa banyak hal baik.</h2>
+            <ul>
+              <li>Semoga pekerjaan dan semua urusan Kakak berjalan lancar.</li>
+              <li>Semoga selalu sehat, bahagia, dan punya waktu untuk istirahat.</li>
+              <li>Semoga semua yang sedang Kakak usahakan bisa tercapai satu per satu.</li>
+              <li>Semoga kita terus punya banyak waktu dan kenangan seru bersama.</li>
+            </ul>
+          </section>
+          <div class="rule"></div>
+          <p class="closing">Aku mungkin jarang ngomong begini, tapi aku sayang dan bangga punya Kakak seperti Kakak. Semoga Kakak selalu tahu betapa berharganya Kakak buat aku.</p>
+          <p class="signature">— Furqon YANG PALING GANTENG, dengan sayang</p>
+        </article>
+
+        <section class="gift-card" aria-labelledby="gift-title">
+          <p class="section-kicker">04 / bagian paling penting</p>
+          <h2 id="gift-title">Nah, soal traktiran…</h2>
+          <p>Kalau Kakak berkenan, bisa ngasih pecingan. Aku senang bisa ikut bikin hari spesial Kakak makin berkesan.</p>
+          <div class="button-row">
+            <button class="button button-primary" id="btn-treat" type="button">Oke, aku traktir 🍜</button>
+            <button class="button button-quiet" id="btn-gift" type="button">Lihat opsi kado 🎁</button>
+          </div>
+          <div class="response" id="treat-response" hidden>
+            <strong>Terima kasih, Kak!</strong>
+            <span>0851-3921-8670</span>
+          </div>
+          <div class="response" id="gift-response" hidden>
+            <strong>Terima kasih, Kak!</strong>
+            <span>APA AJA DEHHH</span>
+          </div>
+        </section>
+        <p class="page-footer">Selesai. Jangan minta aku ngomong manis lagi sampai tahun depan.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
